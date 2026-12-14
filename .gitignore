@@ -1,0 +1,23 @@
+node_modules/
+dist/
+www/
+android/app/build/
+android/.gradle/
+android/build/
+android/.kotlin/
+android/local.properties
+android/app/src/main/assets/public/
+android/capacitor-cordova-android-plugins/build/
+*.apk
+*.aab
+*.exe
+*.log
+
+# dati personali e segreti: mai nel repo
+hondana.json
+*.hondana
+*.env
+.env*
+*.jks
+*.keystore
+key.properties
